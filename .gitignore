@@ -1,0 +1,38 @@
+# Build artifacts
+build/
+cmake-build-*/
+build-*/
+build-coverage/
+build-asan/
+
+build_coverage/
+coverage-html/
+coverage.info
+
+# Compiled objects
+*.o
+*.obj
+*.a
+*.lib
+*.dll
+*.so
+*.dylib
+*.exe
+
+# CMake aux files
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Testing/
+CTestTestfile.cmake
+compile_commands.json
+
+# Editor/OS noise
+.vscode/
+.clangd
+compile_flags.txt
+.DS_Store
+*.log
+
+# Prevent accidental spec inclusion
+*.pdf
